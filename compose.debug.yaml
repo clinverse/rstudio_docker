@@ -1,0 +1,6 @@
+services:
+  rstudiodocker:
+    image: rstudiodocker
+    build:
+      context: .
+      dockerfile: ./Dockerfile
